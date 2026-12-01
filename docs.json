@@ -813,6 +813,102 @@
     {
       "source": "/v/developer/rest-api/:slug*",
       "destination": "/api-reference/overview"
+    },
+    {
+      "source": "/introduction/brand-assets",
+      "destination": "/resources/brand-assets"
+    },
+    {
+      "source": "/v/developer",
+      "destination": "/developers/overview"
+    },
+    {
+      "source": "/developer",
+      "destination": "/developers/overview"
+    },
+    {
+      "source": "/developer/developer-resources",
+      "destination": "/developers/overview"
+    },
+    {
+      "source": "/developer/contract-deployments",
+      "destination": "/developers/contracts"
+    },
+    {
+      "source": "/contracts",
+      "destination": "/developers/contracts"
+    },
+    {
+      "source": "/developer/saucerswap-v1/swap-operations/:slug*",
+      "destination": "/developers/v1/swap/:slug*"
+    },
+    {
+      "source": "/developer/saucerswap-v1/liquidity-operations",
+      "destination": "/developers/v1/liquidity/overview"
+    },
+    {
+      "source": "/developer/saucerswap-v1/liquidity-operations/:slug*",
+      "destination": "/developers/v1/liquidity/:slug*"
+    },
+    {
+      "source": "/developer/saucerswap-v2/swap-operations/:slug*",
+      "destination": "/developers/v2/swap/:slug*"
+    },
+    {
+      "source": "/developer/saucerswap-v2/liquidity-operations/:slug*",
+      "destination": "/developers/v2/liquidity/:slug*"
+    },
+    {
+      "source": "/developer/whbar",
+      "destination": "/developers/whbar/overview"
+    },
+    {
+      "source": "/protocol/whbar",
+      "destination": "/developers/whbar/overview"
+    },
+    {
+      "source": "/developer/rest-api",
+      "destination": "/api-reference/overview"
+    },
+    {
+      "source": "/developer/rest-api/:slug*",
+      "destination": "/api-reference/overview"
+    },
+    {
+      "source": "/resources/audits",
+      "destination": "/developers/security/audits"
+    },
+    {
+      "source": "/developers/security/security-audits",
+      "destination": "/developers/security/audits"
+    },
+    {
+      "source": "/bug-bounty",
+      "destination": "/developers/security/bug-bounty"
+    },
+    {
+      "source": "/bug-bounty-program",
+      "destination": "/developers/security/bug-bounty"
+    },
+    {
+      "source": "/docs/security/bug-bounty",
+      "destination": "/developers/security/bug-bounty"
+    },
+    {
+      "source": "/security/bug-bounty",
+      "destination": "/developers/security/bug-bounty"
+    },
+    {
+      "source": "/resources/bug-bounty",
+      "destination": "/developers/security/bug-bounty"
+    },
+    {
+      "source": "/tokenomics/sauce-token",
+      "destination": "/tokenomics/overview"
+    },
+    {
+      "source": "/tokenomics/emission-schedule",
+      "destination": "/tokenomics/overview"
     }
   ]
 }
