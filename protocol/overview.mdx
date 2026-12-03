@@ -38,7 +38,7 @@ Unified BrewSaucer routes purchased SAUCE consistently across eligible revenue s
 
 ## Liquidity incentives
 
-The Masterchef contract mints base rewards at 1.056992 SAUCE/sec under the [Phase 1 allocation](/tokenomics/overview#phase-1-allocation), a 50% reduction from the previous rate:
+As of December 3, 2026, Masterchef mints 0.94939 SAUCE/sec in [base rewards](/tokenomics/overview#phase-1-allocation). Allocation points split those rewards between the DAO and two liquidity programs:
 
 - **V1 yield farm** — LP token stakers earn SAUCE (and, when enabled, HBAR) according to [farm weights](/protocol/saucerswap-v1/farm-weights) set by governance.
 - **V2 LARI** — the Liquidity-Aligned Reward Initiative rewards V2 positions automatically each two-week epoch, weighted by in-range liquidity. See [LARI weights](/protocol/saucerswap-v2/lari-weights).
@@ -47,9 +47,9 @@ The Masterchef contract mints base rewards at 1.056992 SAUCE/sec under the [Phas
 flowchart TD
   MC[Masterchef] --> BASE[Base rewards]
   MC --> DC[Additive 10% devcut]
-  BASE -->|24%| V1[V1 farms]
-  BASE -->|70%| V2[V2 LARI]
-  BASE -->|6%| DAO[DAO]
+  BASE -->|25.86%| V1[V1 farms]
+  BASE -->|67.46%| V2[V2 LARI]
+  BASE -->|6.68%| DAO[DAO]
   DC -->|30%| BURN[Burn]
   DC -->|70%| OTHER[Non-staking recipients]
 ```

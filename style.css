@@ -4,3 +4,10 @@ chat-assistant-floating-input,
 .chat-assistant-floating-input {
   display: none;
 }
+
+/* The three reward columns fit on phones without Mintlify’s 150px cell minimum. */
+@media (max-width: 640px) {
+  #content .reward-weights td {
+    min-width: 0;
+  }
+}

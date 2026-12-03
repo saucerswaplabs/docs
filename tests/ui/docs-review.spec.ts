@@ -26,14 +26,33 @@ for (const route of uiRoutes) {
       }
       if (route.name === 'tokenomics') {
         await expect(page.getByText('early November 2028', { exact: false })).toBeVisible();
-        await expect(page.getByRole('row', { name: 'Total gross issuance 1.1626912 69.761472 ≈36.67 million' })).toBeVisible();
+        await expect(page.getByRole('row', { name: 'Total gross issuance 1.044329 62.65974 ≈32.93 million' })).toBeVisible();
         await expect(page.getByText('Phase 2 is not active.', { exact: false })).toBeVisible();
         await expect(page.getByRole('link', { name: 'Community pools' })).toHaveCount(0);
       }
+      if (route.name === 'farm-weights') {
+        await expect(page.getByRole('row', { name: 'SAUCE/PRSM 42 3.25%', exact: true })).toBeVisible();
+        await expect(page.getByRole('row', { name: 'Total 1,293 100.00%', exact: true })).toBeVisible();
+        await expect(page.getByRole('row', { name: /HBAR\/KARATE/ })).toHaveCount(0);
+      }
       if (route.name === 'lari-weights') {
-        await expect(page.getByRole('row', { name: 'USDC-HBAR 20.79% 186,067.23', exact: true })).toBeVisible();
-        await expect(page.getByRole('row', { name: 'HBAR-WBNB.axl 0.79% 7,064.20', exact: true })).toBeVisible();
-        await expect(page.getByText('8,938.32', { exact: true })).toHaveCount(0);
+        await expect(page.getByRole('heading', { name: 'Epoch 80 allocations' })).toBeVisible();
+        for (const name of [
+          'USDC/HBAR 23.42% 181,434.97', 'Total 100.00% 774,701.00',
+          'SAUCE/HBAR 50.00% 19,270.00', 'Total 100.00% 38,540.00',
+          'PRSM/USDC 2.50% 19,367.53', 'PRSM/USDC 100.00% 200,000.00',
+        ]) {
+          await expect(page.getByRole('row', { name, exact: true })).toBeVisible();
+        }
+      }
+      if (route.name === 'farm-weights' || route.name === 'lari-weights') {
+        const tables = page.locator('main .reward-weights table');
+        await expect(tables).toHaveCount(route.name === 'farm-weights' ? 1 : 3);
+        for (const table of await tables.all()) {
+          expect(await table.evaluate((el) => el.getBoundingClientRect().right)).toBeLessThanOrEqual(
+            await page.evaluate(() => window.innerWidth),
+          );
+        }
       }
       if (route.name === 'wallet') {
         await expect(page.getByRole('heading', { name: 'Kabila Wallet' })).toBeVisible();
