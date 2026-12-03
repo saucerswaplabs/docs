@@ -1,65 +1,77 @@
 ---
 title: "LARI weights"
-description: "SaucerSwap V2 LARI reward funding under Phase 1, published per-pool SAUCE and HBAR epoch allocations, and links to official distribution results."
+description: "Find the SAUCE, HBAR, and PRSM allocations for each rewarded SaucerSwap V2 pool in Epoch 80, its start and end times, and where to verify completed airdrops."
 ---
 
-Each two-week Liquidity-Aligned Reward Initiative (LARI) epoch distributes rewards across V2 pools according to weights set by [governance](/governance/overview). During Phase 1, V2 LARI receives 3,500 of Masterchef's 5,000 allocation points, or 70% of the base emission rate. See [SAUCE tokenomics](/tokenomics/overview#phase-1-allocation) for the protocol-wide allocation.
+The Liquidity-Aligned Reward Initiative (LARI) assigns each V2 pool a share of each reward token for a two-week epoch. A pool’s weight is its share of that token’s budget, not an APR. Your share of the pool allocation depends on your [in-range liquidity-hours](/protocol/saucerswap-v2#liquidity-aligned-reward-initiative-lari).
 
-The dated epoch budget below is the published distribution allocation. It is separate from the continuous Masterchef funding rate: 44.393664 SAUCE/min, equivalent to approximately 894,976.27 SAUCE over a full 14 days at an unchanged rate. Use the published epoch budget for per-pool distributions rather than recalculating it from an assumed activation time.
+## Epoch 80 allocations
 
-## Epoch 74: October 19, 2026, 17:00 UTC — November 2, 2026, 17:00 UTC
+Epoch 80 runs from November 30, 2026, at 17:00 UTC to December 14, 2026, at 17:00 UTC. Its budget is 774,701 SAUCE, 38,540 HBAR, and 200,000 PRSM. The tables show allocations, not completed payouts.
 
 ### SAUCE rewards
 
-| Pool | Weight | SAUCE allocation |
-| --- | --: | :-- |
-| USDC-HBAR | 20.79% | 186,067.23 |
-| SAUCE-HBAR | 17.08% | 152,863.32 |
-| SAUCE-XSAUCE | 2.42% | 21,658.82 |
-| HBAR-HBARX | 4.00% | 35,799.55 |
-| xSAUCE-HBAR | 1.32% | 11,814.00 |
-| USDC-SAUCE | 1.96% | 17,541.89 |
-| DOVU-HBAR | 9.24% | 82,696.66 |
-| KARATE-HBAR | 1.92% | 17,183.90 |
-| JAM-HBAR | 2.65% | 23,717.28 |
-| CARAT-USDC | 0.60% | 5,370.12 |
-| USDC-WETH (LayerZero) | 2.35% | 21,032.33 |
-| HBAR-WETH (LayerZero) | 7.92% | 70,882.88 |
-| HBAR-WBTC (LayerZero) | 6.39% | 57,189.64 |
-| USDC-WBTC (LayerZero) | 3.46% | 30,966.64 |
-| HBAR-HST | 0.66% | 5,907.11 |
-| HBAR-BONZO | 1.88% | 16,825.91 |
-| HBAR-PACK | 2.33% | 20,853.33 |
-| HBAR-GRELF | 1.32% | 11,814.00 |
-| HBAR-CLXY | 0.89% | 7,965.58 |
-| HBAR-HLQT | 0.72% | 6,444.10 |
-| USDC-HCHF | 0.71% | 6,354.61 |
-| USDC-USDC.axl | 1.76% | 15,751.93 |
-| HBAR-USDT0 | 1.40% | 12,529.99 |
-| USDC-USDT0 | 1.23% | 11,008.52 |
-| HBAR-LINK.axl | 1.49% | 13,335.47 |
-| HBAR-QNT.axl | 1.85% | 16,557.41 |
-| HBAR-WAVAX.axl | 0.87% | 7,786.58 |
-| HBAR-WBNB.axl | 0.79% | 7,064.20 |
-| **Total** | **100.00%** | **894,983.00 SAUCE** |
+The 19 pools below share the epoch’s SAUCE budget. As of December 3, 2026, LARI receives 3,373 of the 5,000 [Masterchef allocation points](/tokenomics/overview#phase-1-allocation), or 67.46% of base SAUCE emissions. Use the published epoch budget, not an estimate from the continuous funding rate, to calculate a pool’s allocation.
+
+<div className="reward-weights">
+
+| V2 pool | Weight | SAUCE allocation |
+| --- | --: | --: |
+| [USDC/HBAR](https://www.saucerswap.finance/pool/0.0.3964804) | 23.42% | 181,434.97 |
+| [SAUCE/HBAR](https://www.saucerswap.finance/pool/0.0.3951117) | 19.24% | 149,052.47 |
+| [DOVU/HBAR](https://www.saucerswap.finance/pool/0.0.5328590) | 10.41% | 80,646.37 |
+| [HBAR/WETH (LayerZero)](https://www.saucerswap.finance/pool/0.0.10018365) | 8.92% | 69,103.33 |
+| [HBAR/WBTC (LayerZero)](https://www.saucerswap.finance/pool/0.0.10093026) | 7.20% | 55,778.47 |
+| [HBAR/HBARX](https://www.saucerswap.finance/pool/0.0.3961531) | 4.50% | 34,861.55 |
+| [USDC/WBTC (LayerZero)](https://www.saucerswap.finance/pool/0.0.10092996) | 3.90% | 30,213.34 |
+| [SAUCE/xSAUCE](https://www.saucerswap.finance/pool/0.0.3964790) | 2.72% | 21,071.87 |
+| [USDC/WETH (LayerZero)](https://www.saucerswap.finance/pool/0.0.9774523) | 2.65% | 20,529.58 |
+| [HBAR/PACK](https://www.saucerswap.finance/pool/0.0.6071119) | 2.62% | 20,297.17 |
+| [PRSM/USDC](https://www.saucerswap.finance/pool/0.0.10970270) | 2.50% | 19,367.53 |
+| [USDC/SAUCE](https://www.saucerswap.finance/pool/0.0.3964860) | 2.21% | 17,120.89 |
+| [HBAR/BONZO](https://www.saucerswap.finance/pool/0.0.8315114) | 2.12% | 16,423.66 |
+| [HBAR/USDT0](https://www.saucerswap.finance/pool/0.0.10414792) | 1.58% | 12,240.28 |
+| [xSAUCE/HBAR](https://www.saucerswap.finance/pool/0.0.3964827) | 1.49% | 11,543.04 |
+| [HBAR/GRELF](https://www.saucerswap.finance/pool/0.0.6126395) | 1.49% | 11,543.04 |
+| [USDC/USDT0](https://www.saucerswap.finance/pool/0.0.10418141) | 1.38% | 10,690.87 |
+| [HBAR/WAVAX.axl](https://www.saucerswap.finance/pool/0.0.10498278) | 0.98% | 7,592.07 |
+| [CARAT/USDC](https://www.saucerswap.finance/pool/0.0.10956134) | 0.67% | 5,190.50 |
+| Total | 100.00% | 774,701.00 |
+
+</div>
+
+Ten pools have a 0% SAUCE weight this epoch: KARATE/HBAR, JAM/HBAR, HBAR/HST, HBAR/CLXY, HBAR/HLQT, USDC/HCHF, USDC/USDC.axl, HBAR/LINK.axl, HBAR/QNT.axl, and HBAR/WBNB.axl.
 
 ### HBAR rewards
 
-HBAR rewards are funded separately from the SAUCE LARI allocation through the POL + Incentive Reserve. Phase 1 retains the 50/50 pool-level split between V2 USDC/HBAR and SAUCE/HBAR; the funded amount varies by epoch.
+The protocol-owned liquidity and incentive reserve funds the HBAR budget separately from SAUCE emissions.
 
-| Pool | Weight | HBAR Allocation |
-| --- | --- | --: |
-| USDC-HBAR | 50.00% | 11,970.00 |
-| SAUCE-HBAR | 50.00% | 11,970.00 |
-| **Total** | **100.00%** | **23,940.00** |
+<div className="reward-weights">
 
-## Epoch airdrop results
+| V2 pool | Weight | HBAR allocation |
+| --- | --: | --: |
+| [USDC/HBAR](https://www.saucerswap.finance/pool/0.0.3964804) | 50.00% | 19,270.00 |
+| [SAUCE/HBAR](https://www.saucerswap.finance/pool/0.0.3951117) | 50.00% | 19,270.00 |
+| Total | 100.00% | 38,540.00 |
 
-The official results repository currently publishes CSV files for Epochs 1–60. Later completed-epoch files were not present when this page was checked on July 29, 2026.
+</div>
 
-<Card title="saucerswap-epoch-results on GitHub" icon="github" horizontal href="https://github.com/saucerswaplabs/saucerswap-epoch-results">
-  Browse and download the published airdrop-result CSV files.
-</Card>
+### PRSM rewards
+
+PRSM/USDC receives all of the epoch’s PRSM budget in addition to its 2.50% share of SAUCE.
+
+<div className="reward-weights">
+
+| V2 pool | Weight | PRSM allocation |
+| --- | --: | --: |
+| [PRSM/USDC](https://www.saucerswap.finance/pool/0.0.10970270) | 100.00% | 200,000.00 |
+| Total | 100.00% | 200,000.00 |
+
+</div>
+
+## Verify allocations and airdrops
+
+Check the [current epoch data](https://api.saucerswap.finance/v2/rewards?display=true) for the schedule and pool weights. For payouts after an epoch closes, use the [published airdrop results](https://github.com/saucerswaplabs/saucerswap-epoch-results).
 
 ## Next steps
 

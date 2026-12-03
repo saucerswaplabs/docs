@@ -1,55 +1,51 @@
 ---
 title: "Farm weights"
-description: "SaucerSwap V1 farm allocation points and each pool's share of the 1,200-point Phase 1 reward budget, with live data and Masterchef verification links."
+description: "Find each SaucerSwap V1 farm’s allocation points and share of SAUCE rewards. Compare its share of the V1 budget with its share of all base Masterchef rewards."
 ---
 
-V1 farms receive 1,200 of Masterchef's 5,000 allocation points during Phase 1: 24% of the base SAUCE emission rate. Individual farm points are integers and sum to the V1 allocation. Governance can change both the top-level allocation and the weights of individual farms.
+As of December 3, 2026, 20 V1 farms share 1,293 of Masterchef’s 5,000 allocation points. Together they receive 25.86% of base SAUCE emissions. V1 weights stay in effect until governance changes them; they do not reset when a V2 reward epoch ends.
 
-## Calculate a farm's share
+## V1 farm allocations
 
-A farm's share of the V1 budget is its allocation points divided by 1,200. Its share of all point-allocated Masterchef rewards is its allocation points divided by 5,000:
+Each percentage is the farm’s share of the 1,293 V1 points, rounded to two decimal places. HBAR/KARATE, HBAR/GRELF, and SAUCE/xSAUCE now have zero points. The table lists only farms with a nonzero weight.
 
-$$
-R_f = 1.056992 \times \frac{p_f}{5{,}000}
-$$
-
-Here, $R_f$ is the farm reward rate in SAUCE/sec, and $p_f$ is the farm's allocation points. The V1 allocation therefore receives 0.25367808 SAUCE/sec in total. Your reward depends on your share of the LP tokens staked in that farm. The additive devcut is separate from these rewards; see [SAUCE tokenomics](/tokenomics/overview#masterchef-emissions).
-
-## Phase 1 farm weights
-
-The September 2026 Phase 1 allocation is shown below. Zero-point farms are omitted, and displayed percentages are rounded.
+<div className="reward-weights">
 
 | V1 pool | Points | V1 share |
 | --- | --: | --: |
-| [HBAR/SAUCE](https://www.saucerswap.finance/pool/0.0.1461945) | 553 | 46.08% |
-| [HBAR/USDC](https://www.saucerswap.finance/pool/0.0.1462797) | 180 | 15.00% |
-| [HBAR/DOVU](https://www.saucerswap.finance/pool/0.0.3817615) | 75 | 6.25% |
-| [HBAR/HSUITE](https://www.saucerswap.finance/pool/0.0.1464178) | 44 | 3.67% |
-| [HBAR/gib](https://www.saucerswap.finance/pool/0.0.7902927) | 39 | 3.25% |
-| [HBAR/PACK](https://www.saucerswap.finance/pool/0.0.5981646) | 36 | 3.00% |
-| [HBAR/xSAUCE](https://www.saucerswap.finance/pool/0.0.1465211) | 27 | 2.25% |
-| [USDC/SAUCE](https://www.saucerswap.finance/pool/0.0.1088553) | 26 | 2.17% |
-| [HBAR/QNT.axl](https://www.saucerswap.finance/pool/0.0.10493791) | 26 | 2.17% |
-| [HBAR/LINK.axl](https://www.saucerswap.finance/pool/0.0.10493780) | 21 | 1.75% |
-| [HBAR/KARATE](https://www.saucerswap.finance/pool/0.0.2751778) | 20 | 1.67% |
-| [HBAR/LCX.axl](https://www.saucerswap.finance/pool/0.0.10493784) | 20 | 1.67% |
-| [HBAR/WAVAX.axl](https://www.saucerswap.finance/pool/0.0.10493801) | 20 | 1.67% |
-| [HBAR/BSL](https://www.saucerswap.finance/pool/0.0.4556534) | 18 | 1.50% |
-| [HBAR/GC](https://www.saucerswap.finance/pool/0.0.3279183) | 17 | 1.42% |
-| [HBAR/DAVINCI](https://www.saucerswap.finance/pool/0.0.4792562) | 15 | 1.25% |
-| [HBAR/KBL](https://www.saucerswap.finance/pool/0.0.7835651) | 15 | 1.25% |
-| [HBAR/HST](https://www.saucerswap.finance/pool/0.0.1463354) | 12 | 1.00% |
-| [SAUCE/xSAUCE](https://www.saucerswap.finance/pool/0.0.1465865) | 11 | 0.92% |
-| [HBAR/STEAM](https://www.saucerswap.finance/pool/0.0.5725728) | 9 | 0.75% |
-| [HBAR/GRELF](https://www.saucerswap.finance/pool/0.0.1462910) | 8 | 0.67% |
-| [HBAR/SENTX](https://www.saucerswap.finance/pool/0.0.3301046) | 8 | 0.67% |
-| **Total** | **1,200** | **100.00%** |
+| [HBAR/SAUCE](https://www.saucerswap.finance/pool/0.0.1461945) | 596 | 46.09% |
+| [HBAR/USDC](https://www.saucerswap.finance/pool/0.0.1462797) | 194 | 15.00% |
+| [HBAR/DOVU](https://www.saucerswap.finance/pool/0.0.3817615) | 81 | 6.26% |
+| [HBAR/HSUITE](https://www.saucerswap.finance/pool/0.0.1464178) | 47 | 3.63% |
+| [HBAR/gib](https://www.saucerswap.finance/pool/0.0.7902927) | 43 | 3.33% |
+| [SAUCE/PRSM](https://www.saucerswap.finance/pool/0.0.10957335) | 42 | 3.25% |
+| [HBAR/PACK](https://www.saucerswap.finance/pool/0.0.5981646) | 39 | 3.02% |
+| [HBAR/xSAUCE](https://www.saucerswap.finance/pool/0.0.1465211) | 29 | 2.24% |
+| [USDC/SAUCE](https://www.saucerswap.finance/pool/0.0.1088553) | 28 | 2.17% |
+| [HBAR/QNT.axl](https://www.saucerswap.finance/pool/0.0.10493791) | 28 | 2.17% |
+| [HBAR/LINK.axl](https://www.saucerswap.finance/pool/0.0.10493780) | 22 | 1.70% |
+| [HBAR/LCX.axl](https://www.saucerswap.finance/pool/0.0.10493784) | 21 | 1.62% |
+| [HBAR/WAVAX.axl](https://www.saucerswap.finance/pool/0.0.10493801) | 21 | 1.62% |
+| [HBAR/BSL](https://www.saucerswap.finance/pool/0.0.4556534) | 19 | 1.47% |
+| [HBAR/GC](https://www.saucerswap.finance/pool/0.0.3279183) | 18 | 1.39% |
+| [HBAR/DAVINCI](https://www.saucerswap.finance/pool/0.0.4792562) | 17 | 1.31% |
+| [HBAR/KBL](https://www.saucerswap.finance/pool/0.0.7835651) | 16 | 1.24% |
+| [HBAR/HST](https://www.saucerswap.finance/pool/0.0.1463354) | 13 | 1.01% |
+| [HBAR/STEAM](https://www.saucerswap.finance/pool/0.0.5725728) | 10 | 0.77% |
+| [HBAR/SENTX](https://www.saucerswap.finance/pool/0.0.3301046) | 9 | 0.70% |
+| Total | 1,293 | 100.00% |
+
+</div>
+
+## Calculate a farm’s reward rate
+
+Divide a farm’s points by 5,000 to get its share of all base rewards. Multiply that fraction by the [Masterchef base rate](/tokenomics/overview#masterchef-emissions), 0.94939 SAUCE/sec as of December 3, 2026. The separate 10% devcut does not enter this calculation.
+
+For example, the SAUCE/PRSM farm has 42 points: 3.25% of V1 rewards (42 ÷ 1,293), or 0.84% of all base rewards (42 ÷ 5,000). Your share of that farm’s rewards depends on your share of its staked LP tokens.
 
 ## Verify current weights
 
-Use the [active farms API](/api-reference/rest/farms/list-farms) for each farm's SAUCE emission rate and the [web app](https://www.saucerswap.finance/) for current rewards and APR. Read allocation points from each farm's configuration in [Masterchef on HashScan](https://hashscan.io/mainnet/contract/0.0.1077627). The API reports the resulting per-farm rate in whole SAUCE/min; divide by 60 to compare it with the SAUCE/sec formula above. It does not expose allocation points.
-
-Adjusting a farm's points changes its share of the reward budget. Check all active V1 farm points together rather than carrying forward percentages from an earlier allocation. The other Phase 1 top-level destinations are V2 LARI at 3,500 points and the DAO at 300 points.
+Read each farm’s allocation points on [Masterchef on HashScan](https://hashscan.io/mainnet/contract/0.0.1077627). The [active farms API](/api-reference/rest/farms/list-farms) reports the resulting SAUCE/min for each farm rather than its points.
 
 ## Next steps
 
