@@ -909,6 +909,26 @@
     {
       "source": "/tokenomics/emission-schedule",
       "destination": "/tokenomics/overview"
+    },
+    {
+      "source": "/protocol/sauce",
+      "destination": "/tokenomics/overview"
+    },
+    {
+      "source": "/developers/contract-deployments",
+      "destination": "/developers/contracts"
+    },
+    {
+      "source": "/resources/saucer-contracts",
+      "destination": "/developers/contracts"
+    },
+    {
+      "source": "/getting-started/faq",
+      "destination": "/get-started/faq"
+    },
+    {
+      "source": "/features/swap",
+      "destination": "/tutorials/swap"
     }
   ]
 }
